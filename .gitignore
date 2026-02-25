@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts (large files — but allow adapters/)
+*.pt
+*.pth
+
+# Training checkpoints (large, not needed for deploy)
+adapters/checkpoint-*
+
+# Hugging Face cache
+.cache/
+
+# Training outputs
+wandb/
+runs/
+logs/
